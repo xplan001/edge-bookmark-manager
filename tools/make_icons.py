@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate Edge Bookmark Manager PNG icons (16/48/128) with no 3rd-party deps.
+"""Generate 收藏夹Pro PNG icons (16/48/128) with no 3rd-party deps.
 
 Uses only the Python standard library to rasterize a simple gradient tile
 with a white bookmark ribbon, then encodes a valid PNG file by hand.

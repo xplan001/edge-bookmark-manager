@@ -1,13 +1,13 @@
 {
   "manifest_version": 3,
-  "name": "Edge 收藏夹管理器",
+  "name": "收藏夹Pro",
   "version": "1.0.0",
-  "description": "强大的 Microsoft Edge 收藏夹管理扩展：搜索、标签分类、编辑删除、排序、导入导出、重复检测，支持深色/浅色主题切换。",
+  "description": "收藏夹Pro —— 强大的 Microsoft Edge 收藏夹管理扩展：搜索、标签分类、编辑删除、排序、导入导出、重复检测、拖拽移动、死链检测，支持深色/浅色主题切换。",
   "permissions": ["bookmarks", "storage", "history"],
   "host_permissions": ["http://*/*", "https://*/*"],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "收藏夹管理器",
+    "default_title": "收藏夹Pro",
     "default_icon": {
       "16": "icons/icon16.png",
       "48": "icons/icon48.png",
